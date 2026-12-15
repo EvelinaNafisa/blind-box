@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Blind Box</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <!-- Logo di bagian atas.
+         Mau pakai logo sendiri? Taruh file logo di folder images,
+         lalu ganti nama file di src di bawah (contoh: images/logo-saya.png) -->
+    <a href="#" class="logo">
+      <img src="img/Evelynnie Blind Box Delight.png" alt="Logo BlindBox Store">
+      <span>BlindBox Store</span>
+    </a>
+  </header>
+
+  <h1>Katalog Blind Box</h1>
+  <p class="subjudul">Klik produk untuk melihat deskripsinya.</p>
+
+  <section>
+    <h2>Pop Mart</h2>
+    <div class="baris">
+
+      <div class="card"
+           data-brand="Pop Mart"
+           data-nama="Labubu"
+           data-deskripsi="Karakter bergigi runcing dengan telinga panjang yang imut sekaligus nakal. Salah satu koleksi yang paling dicari kolektor."
+           data-harga="Rp 250.000">
+        <img src="img/labubu.jpg" alt="Labubu">
+        <h3>Labubu</h3>
+      </div>
+
+      <div class="card"
+           data-brand="Pop Mart"
+           data-nama="Skullpanda"
+           data-deskripsi="Karakter bergaya gelap nan artistik dengan desain unik dan detail yang halus. Favorit penggemar art toy."
+           data-harga="Rp 280.000">
+        <img src="img/skullpanda.jpg" alt="Skullpanda">
+        <h3>Skullpanda</h3>
+      </div>
+
+      <div class="card"
+           data-brand="Pop Mart"
+           data-nama="Molly"
+           data-deskripsi="Karakter bermata besar dengan ekspresi cemberut yang ikonik. Hadir dengan banyak tema dan kostum di setiap seriesnya."
+           data-harga="Rp 230.000">
+        <img src="img/molly.jpg" alt="Molly">
+        <h3>Molly</h3>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <h2>Sonny Angel</h2>
+    <div class="baris">
+
+      <div class="card"
+           data-brand="Sonny Angel"
+           data-nama="Animal Series"
+           data-deskripsi="Figure malaikat mungil dengan topi bertema hewan lucu. Setiap box berisi satu figure acak."
+           data-harga="Rp 160.000">
+        <img src="img/sony angel animal.jpg" alt="Animal Series">
+        <h3>Animal Series</h3>
+      </div>
+
+      <div class="card"
+           data-brand="Sonny Angel"
+           data-nama="Flower Series"
+           data-deskripsi="Sonny Angel dengan topi berbentuk bunga cantik. Cocok untuk hadiah atau pajangan meja."
+           data-harga="Rp 160.000">
+        <img src="img/sony angel flower.jpg" alt="Flower Series">
+        <h3>Flower Series</h3>
+      </div>
+
+      <div class="card"
+           data-brand="Sonny Angel"
+           data-nama="Fruit Series"
+           data-deskripsi="Sonny Angel dengan topi buah-buahan segar yang menggemaskan. Tampilannya ceria dan penuh warna."
+           data-harga="Rp 160.000">
+        <img src="img/Sonny Angel - Fruit Series.jpg" alt="Fruit Series">
+        <h3>Fruit Series</h3>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <h2>Miniso</h2>
+    <div class="baris">
+
+      <div class="card"
+           data-brand="Miniso"
+           data-nama="Hello Kitty"
+           data-deskripsi="Blind box Hello Kitty dengan berbagai gaya manis dan pose lucu. Cocok untuk penggemar karakter klasik ini."
+           data-harga="Rp 85.000">
+        <img src="img/hello kitty.jpg" alt="Hello Kitty">
+        <h3>Hello Kitty</h3>
+      </div>
+
+      <div class="card"
+           data-brand="Miniso"
+           data-nama="Stitch"
+           data-deskripsi="Blind box Stitch yang usil dan menggemaskan dalam berbagai gaya. Pas untuk kolektor karakter biru favorit."
+           data-harga="Rp 85.000">
+        <img src="img/stich.jpg" alt="Stitch">
+        <h3>Stitch</h3>
+      </div>
+
+      <div class="card"
+           data-brand="Miniso"
+           data-nama="We Bare Bears"
+           data-deskripsi="Blind box tiga beruang bersaudara Grizzly, Panda, dan Ice Bear dalam versi mini yang lucu."
+           data-harga="Rp 85.000">
+        <img src="img/we bare bears.jpg" alt="We Bare Bears">
+        <h3>We Bare Bears</h3>
+      </div>
+
+    </div>
+  </section>
+
+  <div id="popup">
+    <div class="popup-kotak">
+      <button id="tombolTutup">&times;</button>
+      <img id="popupFoto" src="" alt="">
+      <div class="popup-isi">
+        <small id="popupBrand"></small>
+        <h2 id="popupNama"></h2>
+        <p id="popupDeskripsi"></p>
+        <strong id="popupHarga"></strong>
+      </div>
+    </div>
+  </div>
+
+
+  <footer>
+    <p>Hubungi dan ikuti kami:</p>
+    <a href="https://www.instagram.com" target="_blank">Instagram</a>
+    <a href="https://wa.com" target="_blank">WhatsApp</a>
+    <p class="hakcipta">&copy; 2026 BlindBox Store</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
